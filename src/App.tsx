@@ -167,7 +167,7 @@ const INITIAL_CONFIG: SalonConfig = {
   openingTime: '08:00',
   closingTime: '19:00',
   openDays: [1, 2, 3, 4, 5, 6], // Mon-Sat
-  adminPassword: 'afro2026',
+  adminPassword: '',
   apiWebhookUrl: 'https://api.z-api.io/instances/YOUR_INSTANCE/token/YOUR_TOKEN/send-text'
 };
 
